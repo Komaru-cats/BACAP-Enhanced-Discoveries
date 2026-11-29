@@ -2946,22 +2946,6 @@
         }
       }
     },
-    "master_breather": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:type_specific/player": {
-              "advancements": {
-                "bacaped:enchanting/master_breather": true
-              }
-            }
-          }
-        }
-      }
-    },
     "master_shearer": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -3004,22 +2988,6 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:enchanting/master_sweeper": true
-              }
-            }
-          }
-        }
-      }
-    },
-    "pimp_my_ride": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:type_specific/player": {
-              "advancements": {
-                "bacaped:enchanting/pimp_my_ride": true
               }
             }
           }
@@ -3666,7 +3634,7 @@
         }
       }
     },
-    "i_am_on_diet": {
+    "i_am_on_a_diet": {
       "trigger": "minecraft:location",
       "conditions": {
         "player": {
@@ -3675,7 +3643,7 @@
           "predicate": {
             "minecraft:type_specific/player": {
               "advancements": {
-                "bacaped:farming/i_am_on_diet": true
+                "bacaped:farming/i_am_on_a_diet": true
               }
             }
           }
@@ -6050,22 +6018,6 @@
         }
       }
     },
-    "deflector": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:type_specific/player": {
-              "advancements": {
-                "bacaped:weaponry/deflector": true
-              }
-            }
-          }
-        }
-      }
-    },
     "explosive_fisherman": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -6188,6 +6140,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:weaponry/surface_to_air_missle": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "that_tickles": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:weaponry/that_tickles": true
               }
             }
           }
