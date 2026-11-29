@@ -381,7 +381,7 @@ execute as @a[advancements={bacaped:statistics/ladder_legend=true}] run scoreboa
 execute as @a[advancements={bacaped:statistics/legend_of_the_races=true}] run scoreboard players operation @s bac_advancements_points += hidden bac_points
 execute as @a[advancements={bacaped:statistics/legendary_artisan=true}] run scoreboard players operation @s bac_advancements_points += hidden bac_points
 execute as @a[advancements={bacaped:statistics/ligmifitation=true}] run scoreboard players operation @s bac_advancements_points += hidden bac_points
-execute as @a[advancements={bacaped:statistics/living_history=true}] run scoreboard players operation @s bac_advancements_points += challenge bac_points
+execute as @a[advancements={bacaped:statistics/living_history=true}] run scoreboard players operation @s bac_advancements_points += hidden bac_points
 execute as @a[advancements={bacaped:statistics/loot_obsession=true}] run scoreboard players operation @s bac_advancements_points += hidden bac_points
 execute as @a[advancements={bacaped:statistics/lord_of_the_tides=true}] run scoreboard players operation @s bac_advancements_points += hidden bac_points
 execute as @a[advancements={bacaped:statistics/master_archaeologist=true}] run scoreboard players operation @s bac_advancements_points += challenge bac_points

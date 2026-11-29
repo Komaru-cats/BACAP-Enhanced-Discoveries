@@ -25,7 +25,8 @@
       ]
     },
     "frame": "challenge",
-    "announce_to_chat": true
+    "announce_to_chat": true,
+    "hidden": true
   },
   "parent": "bacaped:statistics/master_archaeologist",
   "criteria": {

@@ -348,7 +348,6 @@ execute as @a[advancements={bacaped:statistics/frustrated_trader=true}] run scor
 execute as @a[advancements={bacaped:statistics/intermediate_fisher=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:statistics/jungle_gymnast=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:statistics/ladder_legend=true}] run scoreboard players add @s bacaped_advancements 1
-execute as @a[advancements={bacaped:statistics/living_history=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:statistics/master_archaeologist=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:statistics/master_artificer=true}] run scoreboard players add @s bacaped_advancements 1
 execute as @a[advancements={bacaped:statistics/master_of_survival=true}] run scoreboard players add @s bacaped_advancements 1

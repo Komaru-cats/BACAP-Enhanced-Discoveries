@@ -239,22 +239,6 @@
         }
       }
     },
-    "living_history": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:type_specific/player": {
-              "advancements": {
-                "bacaped:statistics/living_history": true
-              }
-            }
-          }
-        }
-      }
-    },
     "master_archaeologist": {
       "trigger": "minecraft:location",
       "conditions": {

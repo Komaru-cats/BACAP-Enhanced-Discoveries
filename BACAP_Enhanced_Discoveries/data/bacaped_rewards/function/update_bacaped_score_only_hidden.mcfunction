@@ -31,6 +31,7 @@ execute as @a[advancements={bacaped:statistics/intercontinental_railway=true}] r
 execute as @a[advancements={bacaped:statistics/legend_of_the_races=true}] run scoreboard players add @s bacaped_advancements_only_hidden 1
 execute as @a[advancements={bacaped:statistics/legendary_artisan=true}] run scoreboard players add @s bacaped_advancements_only_hidden 1
 execute as @a[advancements={bacaped:statistics/ligmifitation=true}] run scoreboard players add @s bacaped_advancements_only_hidden 1
+execute as @a[advancements={bacaped:statistics/living_history=true}] run scoreboard players add @s bacaped_advancements_only_hidden 1
 execute as @a[advancements={bacaped:statistics/loot_obsession=true}] run scoreboard players add @s bacaped_advancements_only_hidden 1
 execute as @a[advancements={bacaped:statistics/lord_of_the_tides=true}] run scoreboard players add @s bacaped_advancements_only_hidden 1
 execute as @a[advancements={bacaped:statistics/master_fisherman=true}] run scoreboard players add @s bacaped_advancements_only_hidden 1
