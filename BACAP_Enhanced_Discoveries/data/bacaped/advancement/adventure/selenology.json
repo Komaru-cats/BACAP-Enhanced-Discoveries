@@ -32,6 +32,15 @@
           "type": "minecraft:all_of",
           "terms": [
             {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "minecraft:overworld"
+                }
+              }
+            },
+            {
               "type": "minecraft:entity_scores",
               "entity": "this",
               "scores": {
@@ -63,6 +72,15 @@
         "player": {
           "type": "minecraft:all_of",
           "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "minecraft:overworld"
+                }
+              }
+            },
             {
               "type": "minecraft:entity_scores",
               "entity": "this",
@@ -96,6 +114,15 @@
           "type": "minecraft:all_of",
           "terms": [
             {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "minecraft:overworld"
+                }
+              }
+            },
+            {
               "type": "minecraft:entity_scores",
               "entity": "this",
               "scores": {
@@ -127,6 +154,15 @@
         "player": {
           "type": "minecraft:all_of",
           "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "minecraft:overworld"
+                }
+              }
+            },
             {
               "type": "minecraft:entity_scores",
               "entity": "this",
@@ -160,6 +196,15 @@
           "type": "minecraft:all_of",
           "terms": [
             {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "minecraft:overworld"
+                }
+              }
+            },
+            {
               "type": "minecraft:entity_scores",
               "entity": "this",
               "scores": {
@@ -191,6 +236,15 @@
         "player": {
           "type": "minecraft:all_of",
           "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "minecraft:overworld"
+                }
+              }
+            },
             {
               "type": "minecraft:entity_scores",
               "entity": "this",
@@ -224,6 +278,15 @@
           "type": "minecraft:all_of",
           "terms": [
             {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "minecraft:overworld"
+                }
+              }
+            },
+            {
               "type": "minecraft:entity_scores",
               "entity": "this",
               "scores": {
@@ -255,6 +318,15 @@
         "player": {
           "type": "minecraft:all_of",
           "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "minecraft:overworld"
+                }
+              }
+            },
             {
               "type": "minecraft:entity_scores",
               "entity": "this",

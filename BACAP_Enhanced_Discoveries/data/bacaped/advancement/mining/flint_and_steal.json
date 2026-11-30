@@ -20,17 +20,6 @@
       "conditions": {
         "item": {
           "items": "minecraft:flint"
-        },
-        "entity": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "distance": {
-              "absolute": {
-                "min": 1
-              }
-            }
-          }
         }
       }
     }

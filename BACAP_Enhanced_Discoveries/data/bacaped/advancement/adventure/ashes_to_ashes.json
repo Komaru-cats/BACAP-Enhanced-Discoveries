@@ -32,14 +32,15 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "minecraft:slots": {
-              "weapon.mainhand": {
-                "items": "minecraft:flint_and_steel"
-              }
-            },
             "minecraft:location": {
               "structures": "minecraft:mansion"
             }
+          }
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": "minecraft:flint_and_steel"
           }
         }
       }
@@ -51,14 +52,15 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "minecraft:slots": {
-              "weapon.mainhand": {
-                "items": "minecraft:flint_and_steel"
-              }
-            },
             "minecraft:location": {
               "structures": "minecraft:swamp_hut"
             }
+          }
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": "minecraft:flint_and_steel"
           }
         }
       }
@@ -70,14 +72,15 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "minecraft:slots": {
-              "weapon.mainhand": {
-                "items": "minecraft:flint_and_steel"
-              }
-            },
             "minecraft:location": {
               "structures": "minecraft:pillager_outpost"
             }
+          }
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": "minecraft:flint_and_steel"
           }
         }
       }

@@ -30,7 +30,7 @@
                   "type": "minecraft:crafted",
                   "stat": "minecraft:cookie",
                   "value": {
-                    "min": 9999
+                    "min": 10000
                   }
                 }
               ]

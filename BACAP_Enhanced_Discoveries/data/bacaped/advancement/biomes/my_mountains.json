@@ -19,109 +19,31 @@
   "parent": "blazeandcave:biomes/high_feet",
   "criteria": {
     "my_mountains": {
-      "trigger": "minecraft:using_item",
+      "trigger": "minecraft:consume_item",
       "conditions": {
         "player": {
-          "type": "minecraft:all_of",
-          "terms": [
-            {
-              "type": "minecraft:entity_properties",
-              "entity": "this",
-              "predicate": {
-                "minecraft:type_specific/player": {
-                  "looking_at": {
-                    "entity_type": "minecraft:goat"
-                  }
-                }
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "entity_type": "minecraft:goat"
               }
             },
-            {
-              "type": "minecraft:any_of",
-              "terms": [
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:frozen_peaks"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:grove"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:jagged_peaks"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:meadow"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:snowy_slopes"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:stony_peaks"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:windswept_forest"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:windswept_gravelly_hills"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:location": {
-                      "biomes": "minecraft:windswept_hills"
-                    }
-                  }
-                }
+            "minecraft:location": {
+              "biomes": [
+                "minecraft:frozen_peaks",
+                "minecraft:grove",
+                "minecraft:jagged_peaks",
+                "minecraft:meadow",
+                "minecraft:snowy_slopes",
+                "minecraft:stony_peaks",
+                "minecraft:windswept_forest",
+                "minecraft:windswept_gravelly_hills",
+                "minecraft:windswept_hills"
               ]
             }
-          ]
+          }
         },
         "item": {
           "items": "minecraft:milk_bucket"

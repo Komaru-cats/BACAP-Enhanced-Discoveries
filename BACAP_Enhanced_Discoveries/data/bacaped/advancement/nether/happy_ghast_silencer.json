@@ -22,7 +22,6 @@
           "entity": "this",
           "predicate": {
             "minecraft:type_specific/player": {
-              "type": "player",
               "stats": [
                 {
                   "type": "minecraft:killed",

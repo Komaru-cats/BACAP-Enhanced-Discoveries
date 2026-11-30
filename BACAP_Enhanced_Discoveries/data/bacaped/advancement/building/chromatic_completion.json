@@ -18,6 +18,18 @@
   },
   "parent": "blazeandcave:building/colors_of_the_wind",
   "criteria": {
+    "green_from_smelting_cactus": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "minecraft:green_dye"
+      }
+    },
+    "lime_from_smelting_sea_pickle": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "minecraft:lime_dye_from_smelting"
+      }
+    },
     "white_from_bone_meal": {
       "trigger": "minecraft:recipe_crafted",
       "conditions": {

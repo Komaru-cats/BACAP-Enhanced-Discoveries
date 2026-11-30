@@ -23,7 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_helmet",
             "predicates": {
               "enchantments": [
                 {
@@ -67,7 +67,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_helmet",
             "predicates": {
               "enchantments": [
                 {
@@ -111,7 +111,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_helmet",
             "predicates": {
               "enchantments": [
                 {
@@ -155,7 +155,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_helmet",
             "predicates": {
               "enchantments": [
                 {
@@ -199,7 +199,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_chestplate",
             "predicates": {
               "enchantments": [
                 {
@@ -237,7 +237,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_chestplate",
             "predicates": {
               "enchantments": [
                 {
@@ -275,7 +275,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_chestplate",
             "predicates": {
               "enchantments": [
                 {
@@ -313,7 +313,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_chestplate",
             "predicates": {
               "enchantments": [
                 {
@@ -351,7 +351,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_leggings",
             "predicates": {
               "enchantments": [
                 {
@@ -389,7 +389,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_leggings",
             "predicates": {
               "enchantments": [
                 {
@@ -427,7 +427,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_leggings",
             "predicates": {
               "enchantments": [
                 {
@@ -465,7 +465,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:netherite_boots",
+            "items": "minecraft:netherite_leggings",
             "predicates": {
               "enchantments": [
                 {

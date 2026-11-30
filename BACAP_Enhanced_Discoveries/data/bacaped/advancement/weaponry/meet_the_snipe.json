@@ -15,21 +15,40 @@
   "parent": "blazeandcave:weaponry/x_bow",
   "criteria": {
     "crossbow_and_spyglass": {
-      "trigger": "minecraft:using_item",
+      "trigger": "minecraft:location",
       "conditions": {
         "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "equipment": {
-              "mainhand": {
-                "items": "minecraft:spyglass"
-              },
-              "offhand": {
-                "items": "minecraft:crossbow"
+          "type": "minecraft:any_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "equipment": {
+                  "mainhand": {
+                    "items": "minecraft:spyglass"
+                  },
+                  "offhand": {
+                    "items": "minecraft:crossbow"
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "equipment": {
+                  "mainhand": {
+                    "items": "minecraft:crossbow"
+                  },
+                  "offhand": {
+                    "items": "minecraft:spyglass"
+                  }
+                }
               }
             }
-          }
+          ]
         }
       }
     }

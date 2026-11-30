@@ -41,10 +41,10 @@
               "chest": {
                 "items": "minecraft:diamond_chestplate"
               },
-              "feet": {
+              "legs": {
                 "items": "minecraft:diamond_leggings"
               },
-              "legs": {
+              "feet": {
                 "items": "minecraft:diamond_boots"
               }
             },

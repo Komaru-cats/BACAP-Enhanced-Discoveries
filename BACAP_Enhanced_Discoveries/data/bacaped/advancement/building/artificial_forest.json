@@ -562,6 +562,32 @@
           }
         ]
       }
+    },
+    "azalea": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:azalea",
+            "count": {
+              "min": 64
+            }
+          }
+        ]
+      }
+    },
+    "flowering_azalea": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:flowering_azalea",
+            "count": {
+              "min": 64
+            }
+          }
+        ]
+      }
     }
   },
   "rewards": {

@@ -27,6 +27,7 @@
           "predicate": {
             "minecraft:entity_type": "minecraft:salmon",
             "location": {
+              "dimension": "minecraft:the_nether",
               "fluid": {
                 "fluids": "#minecraft:lava"
               }

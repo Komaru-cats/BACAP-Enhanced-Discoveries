@@ -26,13 +26,7 @@
               "weapon.mainhand": {
                 "items": "minecraft:mace"
               }
-            }
-          }
-        },
-        "entity": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
+            },
             "minecraft:location": {
               "position": {
                 "y": {

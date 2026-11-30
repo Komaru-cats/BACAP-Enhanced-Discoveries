@@ -520,259 +520,193 @@
       }
     },
     "pillager_outpost": {
-      "trigger": "minecraft:location",
+      "trigger": "minecraft:item_used_on_block",
       "conditions": {
         "player": {
-          "type": "minecraft:all_of",
-          "terms": [
-            {
-              "type": "minecraft:entity_properties",
-              "entity": "this",
-              "predicate": {
-                "location": {
-                  "structures": "minecraft:pillager_outpost"
-                }
-              }
-            },
-            {
-              "type": "minecraft:inverted",
-              "term": {
-                "type": "minecraft:entity_properties",
-                "entity": "this",
-                "predicate": {
-                  "minecraft:type_specific/player": {
-                    "gamemode": [
-                      "spectator"
-                    ]
-                  }
-                }
-              }
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "minecraft:pillager_outpost"
             }
-          ]
+          }
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:brush"
+            ]
+          }
         }
       }
     },
     "ruined_portal": {
-      "trigger": "minecraft:location",
+      "trigger": "minecraft:item_used_on_block",
       "conditions": {
         "player": {
-          "type": "minecraft:all_of",
+          "type": "minecraft:any_of",
           "terms": [
             {
-              "type": "minecraft:any_of",
-              "terms": [
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "location": {
-                      "structures": "minecraft:ruined_portal"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "location": {
-                      "structures": "minecraft:ruined_portal_desert"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "location": {
-                      "structures": "minecraft:ruined_portal_jungle"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "location": {
-                      "structures": "minecraft:ruined_portal_mountain"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "location": {
-                      "structures": "minecraft:ruined_portal_nether"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "location": {
-                      "structures": "minecraft:ruined_portal_ocean"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "location": {
-                      "structures": "minecraft:ruined_portal_swamp"
-                    }
-                  }
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "minecraft:ruined_portal"
                 }
-              ]
+              }
             },
             {
-              "type": "minecraft:inverted",
-              "term": {
-                "type": "minecraft:entity_properties",
-                "entity": "this",
-                "predicate": {
-                  "minecraft:type_specific/player": {
-                    "gamemode": [
-                      "spectator"
-                    ]
-                  }
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "minecraft:ruined_portal_desert"
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "minecraft:ruined_portal_jungle"
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "minecraft:ruined_portal_mountain"
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "minecraft:ruined_portal_nether"
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "minecraft:ruined_portal_ocean"
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "minecraft:ruined_portal_swamp"
                 }
               }
             }
           ]
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:brush"
+            ]
+          }
         }
       }
     },
     "bastion_remnant": {
-      "trigger": "minecraft:location",
+      "trigger": "minecraft:item_used_on_block",
       "conditions": {
         "player": {
-          "type": "minecraft:all_of",
-          "terms": [
-            {
-              "type": "minecraft:entity_properties",
-              "entity": "this",
-              "predicate": {
-                "location": {
-                  "structures": "minecraft:bastion_remnant"
-                }
-              }
-            },
-            {
-              "type": "minecraft:inverted",
-              "term": {
-                "type": "minecraft:entity_properties",
-                "entity": "this",
-                "predicate": {
-                  "minecraft:type_specific/player": {
-                    "gamemode": [
-                      "spectator"
-                    ]
-                  }
-                }
-              }
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "minecraft:bastion_remnant"
             }
-          ]
+          }
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:brush"
+            ]
+          }
         }
       }
     },
     "ancient_city": {
-      "trigger": "minecraft:location",
+      "trigger": "minecraft:item_used_on_block",
       "conditions": {
         "player": {
-          "type": "minecraft:all_of",
-          "terms": [
-            {
-              "type": "minecraft:entity_properties",
-              "entity": "this",
-              "predicate": {
-                "location": {
-                  "structures": "minecraft:ancient_city"
-                }
-              }
-            },
-            {
-              "type": "minecraft:inverted",
-              "term": {
-                "type": "minecraft:entity_properties",
-                "entity": "this",
-                "predicate": {
-                  "minecraft:type_specific/player": {
-                    "gamemode": [
-                      "spectator"
-                    ]
-                  }
-                }
-              }
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "minecraft:ancient_city"
             }
-          ]
+          }
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:brush"
+            ]
+          }
         }
       }
     },
     "trial_chamber": {
-      "trigger": "minecraft:location",
+      "trigger": "minecraft:item_used_on_block",
       "conditions": {
         "player": {
-          "type": "minecraft:all_of",
-          "terms": [
-            {
-              "type": "minecraft:entity_properties",
-              "entity": "this",
-              "predicate": {
-                "location": {
-                  "structures": "minecraft:trial_chambers"
-                }
-              }
-            },
-            {
-              "type": "minecraft:inverted",
-              "term": {
-                "type": "minecraft:entity_properties",
-                "entity": "this",
-                "predicate": {
-                  "minecraft:type_specific/player": {
-                    "gamemode": [
-                      "spectator"
-                    ]
-                  }
-                }
-              }
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "minecraft:trial_chambers"
             }
-          ]
+          }
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:brush"
+            ]
+          }
         }
       }
     },
     "trail_ruins": {
-      "trigger": "minecraft:location",
+      "trigger": "minecraft:item_used_on_block",
       "conditions": {
         "player": {
-          "type": "minecraft:all_of",
-          "terms": [
-            {
-              "type": "minecraft:entity_properties",
-              "entity": "this",
-              "predicate": {
-                "location": {
-                  "structures": "minecraft:trail_ruins"
-                }
-              }
-            },
-            {
-              "type": "minecraft:inverted",
-              "term": {
-                "type": "minecraft:entity_properties",
-                "entity": "this",
-                "predicate": {
-                  "minecraft:type_specific/player": {
-                    "gamemode": [
-                      "spectator"
-                    ]
-                  }
-                }
-              }
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "minecraft:trail_ruins"
             }
-          ]
+          }
+        },
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:brush"
+            ]
+          }
         }
       }
     }

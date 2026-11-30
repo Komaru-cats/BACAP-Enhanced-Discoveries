@@ -10,7 +10,7 @@
       "translate": "Feed a Bee a Wither Rose",
       "color": "green"
     },
-    "frame": "goal",
+    "frame": "task",
     "announce_to_chat": true
   },
   "parent": "blazeandcave:animal/hive_mind",

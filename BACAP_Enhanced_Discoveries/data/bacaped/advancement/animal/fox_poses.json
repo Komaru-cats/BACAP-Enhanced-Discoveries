@@ -1,23 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:spyglass",
-      "components": {
-        "minecraft:profile": {
-          "id": [
-            1671035703,
-            -250330693,
-            -1369778158,
-            -2078722794
-          ],
-          "properties": [
-            {
-              "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODlhM2E5ZTk0NmIxZGNmODUyNzEwY2VmNjM2MzVjYTJjYjA2ZWI4YTVhYWRkMWJlYjZmOTkwNTQ3NDk2MTc4OCJ9fX0="
-            }
-          ]
-        }
-      }
+      "id": "minecraft:spyglass"
     },
     "title": {
       "translate": "Fox Poses"

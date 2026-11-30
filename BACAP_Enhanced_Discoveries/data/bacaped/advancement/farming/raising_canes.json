@@ -58,6 +58,33 @@
         }
       }
     },
+    "muddy_mangrove_roots": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:sugar_cane"
+                }
+              }
+            },
+            {
+              "type": "minecraft:location_check",
+              "offsetY": -1,
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:muddy_mangrove_roots"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
     "pale_moss_block": {
       "trigger": "minecraft:placed_block",
       "conditions": {
