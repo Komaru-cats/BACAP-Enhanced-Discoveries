@@ -26,6 +26,14 @@
               "entity": "this",
               "predicate": {
                 "entity_type": "minecraft:falling_block",
+                "minecraft:nbt": "{BlockState:\"minecraft:anvil\"}"
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:falling_block",
                 "minecraft:nbt": "{BlockState:{id:\"minecraft:anvil\"}}"
               }
             },
@@ -34,7 +42,23 @@
               "entity": "this",
               "predicate": {
                 "entity_type": "minecraft:falling_block",
+                "minecraft:nbt": "{BlockState:\"minecraft:chipped_anvil\"}"
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:falling_block",
                 "minecraft:nbt": "{BlockState:{id:\"minecraft:chipped_anvil\"}}"
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:falling_block",
+                "minecraft:nbt": "{BlockState:\"minecraft:damaged_anvil\"}"
               }
             },
             {

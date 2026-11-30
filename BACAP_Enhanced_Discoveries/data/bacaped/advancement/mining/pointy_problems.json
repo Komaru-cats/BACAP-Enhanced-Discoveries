@@ -18,12 +18,22 @@
   },
   "parent": "blazeandcave:mining/dripstone_drop",
   "criteria": {
-    "trigger": {
+    "pointed_dripstone": {
       "trigger": "minecraft:entity_hurt_player",
       "conditions": {
         "damage": {
           "source_entity": {
             "minecraft:nbt": "{BlockState:{id:\"minecraft:pointed_dripstone\"}}"
+          }
+        }
+      }
+    },
+    "pointed_dripstone_plain": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "minecraft:nbt": "{BlockState:\"minecraft:pointed_dripstone\"}"
           }
         }
       }
@@ -37,12 +47,24 @@
           }
         }
       }
+    },
+    "sulfur_spike_plain": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "minecraft:nbt": "{BlockState:\"minecraft:sulfur_spike\"}"
+          }
+        }
+      }
     }
   },
   "requirements": [
     [
-      "trigger",
-      "sulfur_spike_trigger"
+      "pointed_dripstone",
+      "pointed_dripstone_plain",
+      "sulfur_spike_trigger",
+      "sulfur_spike_plain"
     ]
   ],
   "rewards": {

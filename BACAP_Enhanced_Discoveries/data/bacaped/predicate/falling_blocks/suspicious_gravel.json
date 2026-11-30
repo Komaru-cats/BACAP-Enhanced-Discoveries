@@ -1,0 +1,19 @@
+{
+  "terms": [
+    {
+      "entity": "this",
+      "predicate": {
+        "minecraft:nbt": "{BlockState:\"minecraft:suspicious_gravel\"}"
+      },
+      "type": "minecraft:entity_properties"
+    },
+    {
+      "entity": "this",
+      "predicate": {
+        "minecraft:nbt": "{BlockState:{id:\"minecraft:suspicious_gravel\"}}"
+      },
+      "type": "minecraft:entity_properties"
+    }
+  ],
+  "type": "minecraft:any_of"
+}

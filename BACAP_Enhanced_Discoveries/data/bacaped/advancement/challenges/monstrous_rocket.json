@@ -39,6 +39,23 @@
           "entity": "this",
           "predicate": {
             "minecraft:nbt": "{Inventory:[]}",
+            "equipment": {
+              "head": {
+                "count": 0
+              },
+              "chest": {
+                "count": 0
+              },
+              "legs": {
+                "count": 0
+              },
+              "feet": {
+                "count": 0
+              },
+              "offhand": {
+                "count": 0
+              }
+            },
             "location": {
               "position": {
                 "y": {

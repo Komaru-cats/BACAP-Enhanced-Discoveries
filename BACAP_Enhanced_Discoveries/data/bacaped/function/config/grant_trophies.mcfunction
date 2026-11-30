@@ -143,6 +143,7 @@ execute as @s[advancements={bacaped:nether/the_infernal_cauldron=true}] run func
 execute as @s[advancements={bacaped:nether/the_new_swamp_wont_be_here=true}] run function bacaped_rewards:trophy/nether/the_new_swamp_wont_be_here
 execute as @s[advancements={bacaped:nether/unfamiliar_depths=true}] run function bacaped_rewards:trophy/nether/unfamiliar_depths
 execute as @s[advancements={bacaped:potion/master_of_effects=true}] run function bacaped_rewards:trophy/potion/master_of_effects
+execute as @s[advancements={bacaped:potion/real_immortal=true}] run function bacaped_rewards:trophy/potion/real_immortal
 execute as @s[advancements={bacaped:redstone/what_do_you_know_about_pistons=true}] run function bacaped_rewards:trophy/redstone/what_do_you_know_about_pistons
 execute as @s[advancements={bacaped:statistics/archmage=true}] run function bacaped_rewards:trophy/statistics/archmage
 execute as @s[advancements={bacaped:statistics/ascension_ace=true}] run function bacaped_rewards:trophy/statistics/ascension_ace

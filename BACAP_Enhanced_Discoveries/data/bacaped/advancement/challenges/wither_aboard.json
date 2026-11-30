@@ -19,13 +19,37 @@
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
         "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:location": {
-              "structures": "#minecraft:shipwreck"
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:any_of",
+              "terms": [
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "minecraft:nbt": "{ShoulderEntityRight:{id:\"minecraft:parrot\"}}"
+                  }
+                },
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "minecraft:nbt": "{ShoulderEntityLeft:{id:\"minecraft:parrot\"}}"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:location": {
+                  "structures": "#minecraft:shipwreck"
+                }
+              }
             }
-          }
+          ]
         },
         "entity": {
           "type": "minecraft:entity_properties",

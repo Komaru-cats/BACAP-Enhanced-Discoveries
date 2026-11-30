@@ -1,12 +1,12 @@
 execute if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:dragon_egg"}] \
-        if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:damaged_anvil"}] \
-        if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:chipped_anvil"}] \
-        if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:anvil"}] \
-        if entity @e[type=falling_block,distance=..16,nbt={BlockState:{id:"minecraft:scaffolding"}}] \
-        if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:suspicious_gravel"}] \
-        if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:suspicious_sand"}] \
-        if entity @e[type=falling_block,distance=..16,nbt={BlockState:{id:"minecraft:pointed_dripstone"}}] \
-        if entity @e[type=falling_block,distance=..16,nbt={BlockState:{id:"minecraft:sulfur_spike"}}] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/damaged_anvil] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/chipped_anvil] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/anvil] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/scaffolding] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/suspicious_gravel] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/suspicious_sand] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/pointed_dripstone] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/sulfur_spike] \
         if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:magenta_concrete_powder"}] \
         if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:pink_concrete_powder"}] \
         if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:purple_concrete_powder"}] \
