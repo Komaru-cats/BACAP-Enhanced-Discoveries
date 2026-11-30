@@ -63,7 +63,7 @@ execute as @a[advancements={bacaped:animal/driven_to_death=true}] run scoreboard
 execute as @a[advancements={bacaped:animal/echoing_call=true}] run scoreboard players operation @s bacaped_advancements_points += task bac_points
 execute as @a[advancements={bacaped:animal/exemplary_worker=true}] run scoreboard players operation @s bacaped_advancements_points += challenge bac_points
 execute as @a[advancements={bacaped:animal/extraordinary_duel=true}] run scoreboard players operation @s bacaped_advancements_points += challenge bac_points
-execute as @a[advancements={bacaped:animal/forbidden_flower=true}] run scoreboard players operation @s bacaped_advancements_points += goal bac_points
+execute as @a[advancements={bacaped:animal/forbidden_flower=true}] run scoreboard players operation @s bacaped_advancements_points += task bac_points
 execute as @a[advancements={bacaped:animal/fox_poses=true}] run scoreboard players operation @s bacaped_advancements_points += goal bac_points
 execute as @a[advancements={bacaped:animal/full_catch=true}] run scoreboard players operation @s bacaped_advancements_points += goal bac_points
 execute as @a[advancements={bacaped:animal/furry_fury=true}] run scoreboard players operation @s bacaped_advancements_points += goal bac_points
