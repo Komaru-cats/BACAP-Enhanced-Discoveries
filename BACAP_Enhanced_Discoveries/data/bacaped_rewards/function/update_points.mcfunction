@@ -245,7 +245,6 @@ execute as @a[advancements={bacaped:farming/plant_enthusiast=true}] run scoreboa
 execute as @a[advancements={bacaped:farming/preventive_conversation=true}] run scoreboard players operation @s bac_advancements_points += goal bac_points
 execute as @a[advancements={bacaped:farming/raising_canes=true}] run scoreboard players operation @s bac_advancements_points += goal bac_points
 execute as @a[advancements={bacaped:mining/batman=true}] run scoreboard players operation @s bac_advancements_points += goal bac_points
-execute as @a[advancements={bacaped:mining/bomb_has_been_defused=true}] run scoreboard players operation @s bac_advancements_points += task bac_points
 execute as @a[advancements={bacaped:mining/chief_spide=true}] run scoreboard players operation @s bac_advancements_points += challenge bac_points
 execute as @a[advancements={bacaped:mining/complete_orellection=true}] run scoreboard players operation @s bac_advancements_points += hidden bac_points
 execute as @a[advancements={bacaped:mining/copper_king=true}] run scoreboard players operation @s bac_advancements_points += challenge bac_points

@@ -245,7 +245,6 @@ execute if score bacaped:farming/plant_enthusiast bac_obtained matches 1.. run a
 execute if score bacaped:farming/preventive_conversation bac_obtained matches 1.. run advancement grant @a only bacaped:farming/preventive_conversation
 execute if score bacaped:farming/raising_canes bac_obtained matches 1.. run advancement grant @a only bacaped:farming/raising_canes
 execute if score bacaped:mining/batman bac_obtained matches 1.. run advancement grant @a only bacaped:mining/batman
-execute if score bacaped:mining/bomb_has_been_defused bac_obtained matches 1.. run advancement grant @a only bacaped:mining/bomb_has_been_defused
 execute if score bacaped:mining/chief_spide bac_obtained matches 1.. run advancement grant @a only bacaped:mining/chief_spide
 execute if score bacaped:mining/complete_orellection bac_obtained matches 1.. run advancement grant @a only bacaped:mining/complete_orellection
 execute if score bacaped:mining/copper_king bac_obtained matches 1.. run advancement grant @a only bacaped:mining/copper_king
