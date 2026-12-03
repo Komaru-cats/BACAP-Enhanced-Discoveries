@@ -2,11 +2,19 @@
   "type": "minecraft:any_of",
   "terms": [
     {
-      "type": "minecraft:entity_properties",
-      "entity": "this",
-      "predicate": {
-        "flags": {
-          "is_on_ground": true
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:location": {
+            "position": {
+              "y": {
+                "min": 0,
+                "max": 127
+              }
+            }
+          }
         }
       }
     },
@@ -14,8 +22,8 @@
       "type": "minecraft:entity_properties",
       "entity": "this",
       "predicate": {
-        "flags": {
-          "is_swimming": true
+        "minecraft:flags": {
+          "is_flying": false
         }
       }
     }

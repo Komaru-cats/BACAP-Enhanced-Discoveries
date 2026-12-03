@@ -26,18 +26,36 @@
   "parent": "bacaped:challenges/pulse_detonation_engine",
   "criteria": {
     "trigger": {
-      "trigger": "minecraft:location",
+      "trigger": "minecraft:tick",
       "conditions": {
         "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "movement": {
-              "vertical_speed": {
-                "min": 16700
+          "type": "minecraft:any_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "movement": {
+                  "vertical_speed": {
+                    "min": 16700
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:vehicle": {
+                  "minecraft:movement": {
+                    "vertical_speed": {
+                      "min": 16700
+                    }
+                  }
+                }
               }
             }
-          }
+          ]
         }
       }
     }

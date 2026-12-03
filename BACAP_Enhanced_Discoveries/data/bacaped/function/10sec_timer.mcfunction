@@ -13,9 +13,9 @@ execute as @a[gamemode=!spectator,advancements={bacaped:end/universal_solitude=f
 execute as @a[gamemode=!spectator,advancements={bacaped:monsters/i_uh_forgot_a_composter=false}] at @s run function bacaped:mob_collections/ravager_count
 
 # Mob Universe
-execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={overworld=false}}] in minecraft:overworld run function bacaped:mob_universe/overworld_check
-execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={nether=false}}] in minecraft:the_nether run function bacaped:mob_universe/nether_check
-execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={end=false}}] in minecraft:the_end run function bacaped:mob_universe/end_check
+execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={overworld=false}}] at @s if dimension minecraft:overworld run function bacaped:mob_universe/overworld_check
+execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={nether=false}}] at @s if dimension minecraft:the_nether run function bacaped:mob_universe/nether_check
+execute as @a[gamemode=!spectator,advancements={bacaped:challenges/mob_universe={end=false}}] at @s if dimension minecraft:the_end run function bacaped:mob_universe/end_check
 
 # What are You Doing in My Swamp Check
 execute as @a[gamemode=!spectator,advancements={bacaped:animal/what_are_you_doing_in_my_swamp=false},predicate=bacaped:is_swamp] at @s run function bacaped:mob_collections/what_are_you_doing_in_my_swamp_check
@@ -30,25 +30,25 @@ execute at @a if biome ~ ~ ~ minecraft:the_end run tag @e[predicate=bacaped:inte
 execute as @a[gamemode=!spectator,advancements={bacaped:nether/firefox=false}] at @s if dimension minecraft:the_nether if entity @e[predicate=bacaped:is_red_fox,distance=..16] run advancement grant @s only bacaped:nether/firefox
 
 # Dual Reality
-execute as @a[gamemode=!spectator,advancements={bacaped:adventure/dual_reality=false}] at @s run function bacaped:dual_reality/clear_all
 execute as @a[gamemode=!spectator,advancements={bacaped:adventure/dual_reality=false}] at @s if dimension minecraft:overworld run function bacaped:dual_reality/overworld_check
 execute as @a[gamemode=!spectator,advancements={bacaped:adventure/dual_reality=false}] at @s if dimension minecraft:the_nether run function bacaped:dual_reality/nether_check
 scoreboard players set @a[gamemode=!spectator] bacaped_in_struct_summary 0
 
 # Ghast Squad
-execute as @a[predicate=bacaped:is_on_happy_ghast] run scoreboard players add @n[type=minecraft:happy_ghast] bacaped_ghast_passenger_count 1
-execute as @a at @s run execute on vehicle if entity @s[type=minecraft:happy_ghast,scores={bacaped_ghast_passenger_count=4..}] run execute as @s on passengers run advancement grant @s only bacaped:nether/ghast_squad
-execute as @a[predicate=bacaped:is_on_happy_ghast] run scoreboard players set @n[type=minecraft:happy_ghast] bacaped_ghast_passenger_count 0
+scoreboard players set @e[type=minecraft:happy_ghast] bacaped_ghast_passenger_count 0
+execute as @a on vehicle if entity @s[type=minecraft:happy_ghast] run scoreboard players add @s bacaped_ghast_passenger_count 1
+execute as @e[type=minecraft:happy_ghast,scores={bacaped_ghast_passenger_count=4..}] on passengers if entity @s[type=minecraft:player] run advancement grant @s only bacaped:nether/ghast_squad
+
 
 # Mounted Menace
-execute as @a[gamemode=!spectator,advancements={bacaped:monsters/mounted_menace=false}] at @s if entity @e[predicate=bacaped:mounted_menace/is_husk_on_cold_chicken,distance=..8] if entity @e[predicate=bacaped:mounted_menace/is_witch_on_temperate_chicken,distance=..8] if entity @e[predicate=bacaped:mounted_menace/is_drowned_with_trident_on_warm_chicken,distance=..8] run advancement grant @s only bacaped:challenges/mounted_menace
+execute as @a[gamemode=!spectator,advancements={bacaped:monsters/mounted_menace=false}] at @s if entity @e[predicate=bacaped:mounted_menace/is_husk_on_cold_chicken,distance=..8] if entity @e[predicate=bacaped:mounted_menace/is_witch_on_temperate_chicken,distance=..8] if entity @e[predicate=bacaped:mounted_menace/is_drowned_with_trident_on_warm_chicken,distance=..8] run advancement grant @s only bacaped:monsters/mounted_menace
 
 # Cookie Eater
 function bacaped:cookie_eater/reset
 
 # Advanced Horse Transport
 scoreboard players set @a[gamemode=!spectator, advancements={bacaped:biomes/advanced_horse_transport=false}] bacaped_leashed_horses 0
-execute as @e[type=horse] on leasher run scoreboard players add @s bacaped_leashed_horses 1
+execute as @e[type=horse] on leasher if entity @s[type=player,gamemode=!spectator,advancements={bacaped:biomes/advanced_horse_transport=false}] run scoreboard players add @s bacaped_leashed_horses 1
 execute as @a[gamemode=!spectator, advancements={bacaped:biomes/advanced_horse_transport=false}, scores={bacaped_leashed_horses=3..}] at @s if biome ~ ~ ~ #minecraft:is_ocean if predicate bacaped:has_dolphins_grace run advancement grant @s only bacaped:biomes/advanced_horse_transport
 
 # Day count is increased by 1 at each sunrise
@@ -61,8 +61,7 @@ execute as @a unless score @s bacaped_ignite_tnt matches 1.. run scoreboard play
 execute as @a unless score @s bacaped_totems_used matches 1.. run scoreboard players add @s bacaped_totems_used 0
 execute as @a unless score @s bacaped_cookies_eaten_today matches 1.. run scoreboard players add @s bacaped_cookies_eaten_today 0
 execute as @a unless score @s bacaped_egapple_days matches 1.. run scoreboard players add @s bacaped_egapple_days 0
-execute as @a unless score @s bacaped_ominous_vault_hunter_count matches 1.. run scoreboard players add @s bacaped_cookies_eaten_today 0
-
+execute as @a unless score @s bacaped_ominous_vault_hunter_count matches 1.. run scoreboard players add @s bacaped_ominous_vault_hunter_count 0
 
 # Workstations statistics
 execute as @a run scoreboard players set @s bacaped_villager_profession_blocks_mined 0

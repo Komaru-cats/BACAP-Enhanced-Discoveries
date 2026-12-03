@@ -44,6 +44,6 @@ execute if entity @s[advancements={bacaped:animal/what_a_mess_this_horse_is=fals
 # One in a Million Steed (health > 25, speed > 13 bps, jump height > 4 blocks)
 # speed score ≈ 30112.23920
 # jump score ≈ 80555.99376
-execute if entity @s[advancements={bacaped:challenges/one_in_a_million_steed=false}] if score @s bacaped_horse_health matches 26.. if score @s bacaped_horse_speed matches 30113.. if score @s bacaped_horse_jump matches 80556.. run advancement grant @s only bacaped:challenges/one_in_a_million_steed
+execute if entity @s[advancements={bacaped:animal/one_in_a_million_steed=false}] if score @s bacaped_horse_health matches 26.. if score @s bacaped_horse_speed matches 30113.. if score @s bacaped_horse_jump matches 80556.. run advancement grant @s only bacaped:animal/one_in_a_million_steed
 
 advancement revoke @s only bacaped:technical/check_horse_stats

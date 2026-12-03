@@ -4,5 +4,5 @@ execute if block ~ ~ ~ minecraft:lava_cauldron run scoreboard players add @s bac
 
 execute unless block ~ ~ ~ minecraft:lava_cauldron run scoreboard players set @s bacaped_in_lava_cauldron 0
 
-execute if score @s bacaped_in_lava_cauldron matches 300.. run advancement grant @s only bacaped:biomes/the_infernal_cauldron
+execute if score @s bacaped_in_lava_cauldron matches 300.. run advancement grant @s only bacaped:nether/the_infernal_cauldron
 execute if score @s bacaped_in_lava_cauldron matches 300.. run scoreboard players set @s bacaped_in_lava_cauldron 0

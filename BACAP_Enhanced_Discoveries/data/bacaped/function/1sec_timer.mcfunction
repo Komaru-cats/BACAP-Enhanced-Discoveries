@@ -34,10 +34,10 @@ execute as @a[scores={bacaped_dvw6=1}] run function bacaped:dragon_vs_warden_vi/
 execute as @a[advancements={bacaped:animal/camel_adventure=false}] run execute unless entity @s[predicate=bacaped:is_sitting_on_camel] run advancement revoke @s only bacaped:animal/camel_adventure
 
 # Big Pig Adventure
-execute as @a[advancements={bacaped:challenges/big_pig_adventure=false}] run execute unless entity @s[predicate=bacaped:is_sitting_on_pig] run advancement revoke @s only bacaped:challenges/big_pig_adventure
+execute as @a[advancements={bacaped:nether/big_pig_adventure=false}] run execute unless entity @s[predicate=bacaped:is_sitting_on_pig] run advancement revoke @s only bacaped:nether/big_pig_adventure
 
 # Big End Adventure
-execute as @a[advancements={bacaped:challenges/big_end_adventure=false}] run execute unless entity @s[predicate=bacaped:is_sitting_on_strider] run advancement revoke @s only bacaped:challenges/big_end_adventure
+execute as @a[advancements={bacaped:end/big_end_adventure=false}] run execute unless entity @s[predicate=bacaped:is_sitting_on_strider] run advancement revoke @s only bacaped:end/big_end_adventure
 
 # Intergalactic Journey
 execute as @a[advancements={bacaped:end/intergalactic_journey=false}] unless predicate bacaped:in_boat run advancement revoke @s only bacaped:end/intergalactic_journey
@@ -47,9 +47,6 @@ execute as @a[advancements={bacaped:challenges/pooch_purge_pilot=false}] run exe
 
 # Australia
 execute as @a[advancements={bacaped:animal/australia=false}] at @s if entity @e[type=pig,distance=..8,predicate=bacaped:australia_pig] run advancement grant @s only bacaped:animal/australia
-
-# Dead Carnival
-execute as @a[gamemode=!spectator,advancements={bacaped:challenges/dead_carnival=false}] run advancement revoke @s only bacaped:challenges/dead_carnival
 
 # Flap, Don't Fall
 execute as @a[gamemode=!spectator,advancements={bacaped:nether/flap_dont_fall=false},predicate=bacaped:flap_dont_fall_reset] at @s run function bacaped:flap_dont_fall_reset
@@ -73,11 +70,8 @@ execute as @a[advancements={bacaped:farming/i_am_on_a_diet=false},gamemode=!spec
 # Unlucky score
 function bacaped:unlucky_check
 
-# Air Battle
-execute as @a[gamemode=!spectator, advancements={bacaped:weaponry/air_battle=false}] at @s if predicate bacaped:reset_air_battle run scoreboard players set @s bacaped_air_battle 0
-
 # Exemplary_worker
-execute as @a[gamemode=!spectator, advancements={bacaped:farming/exemplary_worker=false}] at @s if entity @e[type=minecraft:bee,distance=..16,nbt={CropsGrownSincePollination:10}] run advancement grant @s only bacaped:farming/exemplary_worker
+execute as @a[gamemode=!spectator, advancements={bacaped:animal/exemplary_worker=false}] at @s if entity @e[type=minecraft:bee,distance=..16,nbt={CropsGrownSincePollination:10}] run advancement grant @s only bacaped:animal/exemplary_worker
 
 # One Small Step for Man
 execute as @a[gamemode=!spectator, advancements={bacaped:end/one_small_step_for_man=false}] at @s if predicate bacaped:min_y_350 positioned ~-0.5 ~-0.1 ~-0.5 if entity @e[type=shulker,dx=0,dy=0,dz=0] run advancement grant @s only bacaped:end/one_small_step_for_man

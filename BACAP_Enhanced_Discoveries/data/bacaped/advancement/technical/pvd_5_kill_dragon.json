@@ -9,6 +9,14 @@
           "predicate": {
             "minecraft:entity_type": "minecraft:ender_dragon"
           }
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "minecraft:fireworks",
+              "expected": true
+            }
+          ]
         }
       }
     }

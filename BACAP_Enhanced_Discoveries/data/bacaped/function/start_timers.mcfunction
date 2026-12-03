@@ -65,10 +65,10 @@ scoreboard players set #bacaped_16 bacaped_chunk 16
 # Display Scoreboards
 scoreboard objectives add bacaped_advancements dummy {"translate":"ED Advancements","color":"white"}
 scoreboard objectives add bacaped_all_advancements dummy {"translate":"All ED Advancements","color":"white"}
-scoreboard objectives add bacaped_advancements_only_hiddens dummy {"translate":"Hidden ED Advancements","color":"white"}
+scoreboard objectives add bacaped_advancements_only_hidden dummy {"translate":"Hidden ED Advancements","color":"white"}
 scoreboard objectives modify bacaped_advancements numberformat styled {"color":"green"}
 scoreboard objectives modify bacaped_all_advancements numberformat styled {"color":"green"}
-scoreboard objectives modify bacaped_advancements_only_hiddens numberformat styled {"color":"green"}
+scoreboard objectives modify bacaped_advancements_only_hidden numberformat styled {"color":"green"}
 scoreboard objectives add bacaped_advancements_points dummy {"translate":"ED Advancement Points","color":"white"}
 scoreboard objectives modify bacaped_advancements_points numberformat styled {"color":"green"}
 # For eq. check in advancement_made_macro

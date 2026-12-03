@@ -12,6 +12,7 @@
             "minecraft:lush_caves",
             "minecraft:sulfur_caves"
           ],
+          "dimension": "minecraft:overworld",
           "can_see_sky": false
         }
       }
