@@ -76,6 +76,11 @@
               "biomes": "minecraft:mangrove_swamp"
             }
           }
+        },
+        "killing_blow": {
+          "direct_entity": {
+            "minecraft:entity_type": "#minecraft:arrows"
+          }
         }
       }
     }

@@ -35,8 +35,8 @@
               "type": "minecraft:entity_properties",
               "entity": "this",
               "predicate": {
-                "movement": {
-                  "vertical_speed": {
+                "minecraft:movement": {
+                  "y": {
                     "min": 16700
                   }
                 }
@@ -48,8 +48,59 @@
               "predicate": {
                 "minecraft:vehicle": {
                   "minecraft:movement": {
-                    "vertical_speed": {
+                    "y": {
                       "min": 16700
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:vehicle": {
+                  "minecraft:vehicle": {
+                    "minecraft:movement": {
+                      "y": {
+                        "min": 16700
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:vehicle": {
+                  "minecraft:vehicle": {
+                    "minecraft:vehicle": {
+                      "minecraft:movement": {
+                        "y": {
+                          "min": 16700
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:vehicle": {
+                  "minecraft:vehicle": {
+                    "minecraft:vehicle": {
+                      "minecraft:vehicle": {
+                        "minecraft:movement": {
+                          "y": {
+                            "min": 16700
+                          }
+                        }
+                      }
                     }
                   }
                 }
