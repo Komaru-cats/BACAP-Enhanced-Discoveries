@@ -56,7 +56,7 @@ execute as @a[gamemode=!spectator, advancements={bacaped:animal/i_am_a_train=fal
 
 # Scores
 # In lava cauldron score
-execute as @a[advancements={bacaped:biomes/the_infernal_cauldron=false},gamemode=!spectator] at @s run function bacaped:scores/in_lava_cauldron
+execute as @a[advancements={bacaped:nether/the_infernal_cauldron=false},gamemode=!spectator] at @s run function bacaped:scores/in_lava_cauldron
 
 # In cave score
 execute as @a[advancements={bacaped:mining/distorted_cave_maze=false},gamemode=!spectator] run function bacaped:scores/in_cave
