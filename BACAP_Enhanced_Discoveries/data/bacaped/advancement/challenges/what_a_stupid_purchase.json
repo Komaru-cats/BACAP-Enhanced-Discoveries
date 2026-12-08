@@ -10,7 +10,7 @@
       "translate": "What a Stupid Purchase"
     },
     "description": {
-      "translate": "Buy Pointed Dripstone or Sulfur Spike from a Wandering Trader in its native caves",
+      "translate": "Buy Pointed Dripstone, Sulfur Spike or Icicle from a Wandering Trader in its native caves",
       "color": "light_purple"
     },
     "frame": "challenge",
@@ -51,12 +51,30 @@
           "items": "minecraft:sulfur_spike"
         }
       }
+    },
+    "buy_icicle": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "minecraft:ice_caves"
+            }
+          }
+        },
+        "item": {
+          "items": "minecraft:icicle"
+        }
+      }
     }
   },
   "requirements": [
     [
       "buy_pointed_dripstone",
-      "buy_sulfur_spike"
+      "buy_sulfur_spike",
+      "buy_icicle"
     ]
   ],
   "rewards": {

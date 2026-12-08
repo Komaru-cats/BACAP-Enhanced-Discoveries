@@ -1,0 +1,2 @@
+scoreboard players reset @s bacaped_natures_slot_machine_prev
+scoreboard players reset @s bacaped_natures_slot_machine_prev2

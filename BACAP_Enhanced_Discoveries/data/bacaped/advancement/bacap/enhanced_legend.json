@@ -626,6 +626,22 @@
         }
       }
     },
+    "the_great_outdoors": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:adventure/the_great_outdoors": true
+              }
+            }
+          }
+        }
+      }
+    },
     "thorny_prices": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -1858,6 +1874,22 @@
         }
       }
     },
+    "glacial_architect": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:biomes/glacial_architect": true
+              }
+            }
+          }
+        }
+      }
+    },
     "good_dreams": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -1900,22 +1932,6 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:biomes/ice_cubed": true
-              }
-            }
-          }
-        }
-      }
-    },
-    "ice_sculptor": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:type_specific/player": {
-              "advancements": {
-                "bacaped:biomes/ice_sculptor": true
               }
             }
           }
@@ -2204,6 +2220,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:building/heavy_industry": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "home_away_from_home": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:building/home_away_from_home": true
               }
             }
           }
@@ -3458,6 +3490,22 @@
         }
       }
     },
+    "a_fungal_feast": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:farming/a_fungal_feast": true
+              }
+            }
+          }
+        }
+      }
+    },
     "apple_addiction": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -3484,6 +3532,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:farming/auto_cactus": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "bouncy_biology": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:farming/bouncy_biology": true
               }
             }
           }
@@ -3676,6 +3740,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:farming/more_more_cookies": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "natures_slot_machine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:farming/natures_slot_machine": true
               }
             }
           }
@@ -3890,6 +3970,22 @@
         }
       }
     },
+    "industrial_refrigeration": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:mining/industrial_refrigeration": true
+              }
+            }
+          }
+        }
+      }
+    },
     "light_at_the_end_of_the_tunnel": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -3970,6 +4066,22 @@
         }
       }
     },
+    "one_cube_power": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:mining/one_cube_power": true
+              }
+            }
+          }
+        }
+      }
+    },
     "pitmaster": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -4028,6 +4140,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:mining/reinforced_miner": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "something_beneath_us": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:mining/something_beneath_us": true
               }
             }
           }
@@ -4930,6 +5058,22 @@
         }
       }
     },
+    "cold_blooded_killer": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:potion/cold_blooded_killer": true
+              }
+            }
+          }
+        }
+      }
+    },
     "cowabunga_it_is": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -5036,6 +5180,38 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:potion/seasick": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "the_cold_never_bothered_me": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:potion/the_cold_never_bothered_me": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "thermal_shock": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:potion/thermal_shock": true
               }
             }
           }
@@ -5970,6 +6146,22 @@
         }
       }
     },
+    "cryo_artillery": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:weaponry/cryo_artillery": true
+              }
+            }
+          }
+        }
+      }
+    },
     "dead-eye": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -6092,6 +6284,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:weaponry/snow_fights": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "snowballs_big_brother": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:weaponry/snowballs_big_brother": true
               }
             }
           }

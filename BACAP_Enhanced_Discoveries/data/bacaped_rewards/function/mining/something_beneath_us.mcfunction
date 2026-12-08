@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:mining/something_beneath_us",reward_id:"mining/something_beneath_us",tier:"task"}

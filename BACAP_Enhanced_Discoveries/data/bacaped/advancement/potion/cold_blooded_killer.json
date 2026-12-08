@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:splash_potion",
+      "components": {
+        "minecraft:potion_contents": "minecraft:freezing"
+      }
+    },
+    "title": {
+      "translate": "Cold-Blooded Killer"
+    },
+    "description": {
+      "translate": "Kill every type of mob that takes quintuple freezing damage while they are affected by Freezing",
+      "color": "#75E1FF"
+    },
+    "frame": "goal",
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:potion/freeze_ray",
+  "criteria": {
+    "blaze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:blaze",
+            "minecraft:effects": {
+              "minecraft:freezing": {}
+            }
+          }
+        }
+      }
+    },
+    "magma_cube": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:magma_cube",
+            "minecraft:effects": {
+              "minecraft:freezing": {}
+            }
+          }
+        }
+      }
+    },
+    "strider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:strider",
+            "minecraft:effects": {
+              "minecraft:freezing": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "bacaped_rewards:potion/cold_blooded_killer"
+  }
+}

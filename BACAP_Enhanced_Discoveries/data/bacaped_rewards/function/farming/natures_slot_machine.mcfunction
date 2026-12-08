@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:farming/natures_slot_machine",reward_id:"farming/natures_slot_machine",tier:"goal"}

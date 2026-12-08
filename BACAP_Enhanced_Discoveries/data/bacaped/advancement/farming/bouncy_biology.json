@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:shelf_mushroom"
+    },
+    "title": {
+      "translate": "Bouncy Biology"
+    },
+    "description": {
+      "translate": "Use Bone Meal on a small Shelf Mushroom",
+      "color": "green"
+    },
+    "frame": "task",
+    "announce_to_chat": true
+  },
+  "parent": "bacaped:farming/failed_successfully",
+  "criteria": {
+    "main_hand": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:shelf_mushroom"
+                }
+              }
+            },
+            {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "items": "minecraft:bone_meal"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "bacaped_rewards:farming/bouncy_biology"
+  }
+}

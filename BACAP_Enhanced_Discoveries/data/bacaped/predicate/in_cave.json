@@ -7,6 +7,7 @@
       "predicate": {
         "location": {
           "biomes": [
+            "minecraft:ice_caves",
             "minecraft:deep_dark",
             "minecraft:dripstone_caves",
             "minecraft:lush_caves",

@@ -38,6 +38,7 @@ execute if score bacaped:adventure/suspicious_miner bac_obtained_light_purple ma
 execute if score bacaped:adventure/team_waterless bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:adventure/team_waterless
 execute if score bacaped:adventure/thats_a_new_style bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:adventure/thats_a_new_style
 execute if score bacaped:adventure/the_beginning_of_the_day bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:adventure/the_beginning_of_the_day
+execute if score bacaped:adventure/the_great_outdoors bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:adventure/the_great_outdoors
 execute if score bacaped:adventure/the_hardest_and_unfairest_one_yet bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:adventure/the_hardest_and_unfairest_one_yet
 execute if score bacaped:adventure/thorny_prices bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:adventure/thorny_prices
 execute if score bacaped:adventure/uncontrolled_reproduction bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:adventure/uncontrolled_reproduction
@@ -119,10 +120,10 @@ execute if score bacaped:biomes/accept_cookies bac_obtained_light_purple matches
 execute if score bacaped:biomes/advanced_horse_transport bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/advanced_horse_transport
 execute if score bacaped:biomes/coolgrill bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/coolgrill
 execute if score bacaped:biomes/death_fell_accident_water bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/death_fell_accident_water
+execute if score bacaped:biomes/glacial_architect bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/glacial_architect
 execute if score bacaped:biomes/good_dreams bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/good_dreams
 execute if score bacaped:biomes/hydrodynamic bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/hydrodynamic
 execute if score bacaped:biomes/ice_cubed bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/ice_cubed
-execute if score bacaped:biomes/ice_sculptor bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/ice_sculptor
 execute if score bacaped:biomes/icy_pirates bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/icy_pirates
 execute if score bacaped:biomes/lost_ruin bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/lost_ruin
 execute if score bacaped:biomes/my_mountains bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:biomes/my_mountains
@@ -141,6 +142,7 @@ execute if score bacaped:building/artificial_forest bac_obtained_light_purple ma
 execute if score bacaped:building/bee_design bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:building/bee_design
 execute if score bacaped:building/chromatic_completion bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:building/chromatic_completion
 execute if score bacaped:building/heavy_industry bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:building/heavy_industry
+execute if score bacaped:building/home_away_from_home bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:building/home_away_from_home
 execute if score bacaped:building/pot_on_a_pot bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:building/pot_on_a_pot
 execute if score bacaped:building/potception bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:building/potception
 execute if score bacaped:building/secret_passage bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:building/secret_passage
@@ -225,8 +227,10 @@ execute if score bacaped:end/void_being bac_obtained_light_purple matches 1.. ru
 execute if score bacaped:end/void_hammer bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:end/void_hammer
 execute if score bacaped:end/weightlessness bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:end/weightlessness
 execute if score bacaped:end/you_goat_me_to_an_end bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:end/you_goat_me_to_an_end
+execute if score bacaped:farming/a_fungal_feast bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/a_fungal_feast
 execute if score bacaped:farming/apple_addiction bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/apple_addiction
 execute if score bacaped:farming/auto_cactus bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/auto_cactus
+execute if score bacaped:farming/bouncy_biology bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/bouncy_biology
 execute if score bacaped:farming/christmas_spirit bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/christmas_spirit
 execute if score bacaped:farming/closed_loop_economy bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/closed_loop_economy
 execute if score bacaped:farming/cookie_eater bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/cookie_eater
@@ -239,6 +243,7 @@ execute if score bacaped:farming/high_risk bac_obtained_light_purple matches 1..
 execute if score bacaped:farming/i_am_on_a_diet bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/i_am_on_a_diet
 execute if score bacaped:farming/its_midnight_already bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/its_midnight_already
 execute if score bacaped:farming/more_more_cookies bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/more_more_cookies
+execute if score bacaped:farming/natures_slot_machine bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/natures_slot_machine
 execute if score bacaped:farming/not_fireflies bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/not_fireflies
 execute if score bacaped:farming/overpayment bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/overpayment
 execute if score bacaped:farming/plant_enthusiast bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:farming/plant_enthusiast
@@ -253,15 +258,18 @@ execute if score bacaped:mining/deepslated_miner bac_obtained_light_purple match
 execute if score bacaped:mining/distorted_cave_maze bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/distorted_cave_maze
 execute if score bacaped:mining/flint_and_steal bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/flint_and_steal
 execute if score bacaped:mining/high_effort_inefficiency bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/high_effort_inefficiency
+execute if score bacaped:mining/industrial_refrigeration bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/industrial_refrigeration
 execute if score bacaped:mining/light_at_the_end_of_the_tunnel bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/light_at_the_end_of_the_tunnel
 execute if score bacaped:mining/logistics_nightmare bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/logistics_nightmare
 execute if score bacaped:mining/metal_nameplate bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/metal_nameplate
 execute if score bacaped:mining/mind_the_gap bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/mind_the_gap
 execute if score bacaped:mining/oh_my_broken_legs bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/oh_my_broken_legs
+execute if score bacaped:mining/one_cube_power bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/one_cube_power
 execute if score bacaped:mining/pitmaster bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/pitmaster
 execute if score bacaped:mining/pointy_problems bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/pointy_problems
 execute if score bacaped:mining/redstoner bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/redstoner
 execute if score bacaped:mining/reinforced_miner bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/reinforced_miner
+execute if score bacaped:mining/something_beneath_us bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/something_beneath_us
 execute if score bacaped:mining/the_cult_of_the_spyglass bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/the_cult_of_the_spyglass
 execute if score bacaped:mining/the_gravity_of_the_situation bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/the_gravity_of_the_situation
 execute if score bacaped:mining/the_master_of_falls bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:mining/the_master_of_falls
@@ -323,6 +331,7 @@ execute if score bacaped:nether/the_new_swamp_wont_be_here bac_obtained_light_pu
 execute if score bacaped:nether/unfamiliar_depths bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:nether/unfamiliar_depths
 execute if score bacaped:nether/withering_depths bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:nether/withering_depths
 execute if score bacaped:potion/armor_in_a_bottle bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/armor_in_a_bottle
+execute if score bacaped:potion/cold_blooded_killer bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/cold_blooded_killer
 execute if score bacaped:potion/cowabunga_it_is bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/cowabunga_it_is
 execute if score bacaped:potion/flashlight bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/flashlight
 execute if score bacaped:potion/healed_by_pain bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/healed_by_pain
@@ -330,6 +339,8 @@ execute if score bacaped:potion/jump_for_joy bac_obtained_light_purple matches 1
 execute if score bacaped:potion/master_of_effects bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/master_of_effects
 execute if score bacaped:potion/real_immortal bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/real_immortal
 execute if score bacaped:potion/seasick bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/seasick
+execute if score bacaped:potion/the_cold_never_bothered_me bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/the_cold_never_bothered_me
+execute if score bacaped:potion/thermal_shock bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/thermal_shock
 execute if score bacaped:potion/trial_potions bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/trial_potions
 execute if score bacaped:potion/worst_cleric_in_the_world bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/worst_cleric_in_the_world
 execute if score bacaped:potion/youre_not_the_zillager bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:potion/youre_not_the_zillager
@@ -420,6 +431,7 @@ execute if score bacaped:statistics/wolf_of_villager_st bac_obtained_light_purpl
 execute if score bacaped:statistics/your_legs_are_beat bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:statistics/your_legs_are_beat
 execute if score bacaped:weaponry/air_battle bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/air_battle
 execute if score bacaped:weaponry/cold_betrayal bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/cold_betrayal
+execute if score bacaped:weaponry/cryo_artillery bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/cryo_artillery
 execute if score bacaped:weaponry/dead-eye bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/dead-eye
 execute if score bacaped:weaponry/explosive_fisherman bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/explosive_fisherman
 execute if score bacaped:weaponry/frightening_fishing bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/frightening_fishing
@@ -430,6 +442,7 @@ execute if score bacaped:weaponry/more_shields bac_obtained_light_purple matches
 execute if score bacaped:weaponry/renowned_armament bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/renowned_armament
 execute if score bacaped:weaponry/shield_of_achilles bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/shield_of_achilles
 execute if score bacaped:weaponry/snow_fights bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/snow_fights
+execute if score bacaped:weaponry/snowballs_big_brother bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/snowballs_big_brother
 execute if score bacaped:weaponry/surface_to_air_missle bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/surface_to_air_missle
 execute if score bacaped:weaponry/that_tickles bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/that_tickles
 execute if score bacaped:weaponry/the_explosive_adventure bac_obtained_light_purple matches 1.. run advancement grant @a[team=bac_teamlight_purple] only bacaped:weaponry/the_explosive_adventure

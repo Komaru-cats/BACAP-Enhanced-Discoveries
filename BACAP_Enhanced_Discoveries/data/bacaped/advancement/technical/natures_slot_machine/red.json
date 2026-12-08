@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            "bacaped:natures_slot_machine/grown_tree",
+            "bacaped:natures_slot_machine/only_red"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "bacaped:natures_slot_machine/red"
+  }
+}

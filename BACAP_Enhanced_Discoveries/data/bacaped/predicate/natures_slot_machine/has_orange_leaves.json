@@ -1,0 +1,1325 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 3,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 3,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 3,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 3,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 3,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 3,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 3,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 3,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 3,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 4,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 4,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 4,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 4,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 4,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 4,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 4,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 4,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 4,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 5,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 5,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 5,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 5,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 5,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 5,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 5,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 5,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 5,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 6,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 6,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 6,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 6,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 6,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 6,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 6,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 6,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 6,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 7,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 7,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 7,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 7,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 7,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 7,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 7,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 7,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 7,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 8,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 8,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 8,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 8,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 8,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 8,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 8,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 8,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 8,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 9,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 9,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 9,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 9,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 9,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 9,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 9,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 9,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 9,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 10,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 10,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 10,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 10,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 10,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 10,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 10,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 10,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 10,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 11,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 11,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 11,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 11,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 11,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 11,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 11,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 11,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 11,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 12,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 12,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 12,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 12,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 12,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 12,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 12,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 12,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 12,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 13,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 13,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 13,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 13,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 13,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 13,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": 1,
+      "offsetY": 13,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 13,
+      "offsetZ": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetX": -1,
+      "offsetY": 13,
+      "offsetZ": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:orange_poplar_leaves",
+          "state": {
+            "persistent": "false"
+          }
+        }
+      }
+    }
+  ]
+}

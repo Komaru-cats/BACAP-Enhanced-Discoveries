@@ -30,6 +30,16 @@
         }
       }
     },
+    "freezing": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:freezing": {
+            "amplifier": {}
+          }
+        }
+      }
+    },
     "trial_omen": {
       "trigger": "minecraft:effects_changed",
       "conditions": {

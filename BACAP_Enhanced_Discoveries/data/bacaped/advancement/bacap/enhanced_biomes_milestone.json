@@ -79,6 +79,22 @@
         }
       }
     },
+    "glacial_architect": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:biomes/glacial_architect": true
+              }
+            }
+          }
+        }
+      }
+    },
     "good_dreams": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -121,22 +137,6 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:biomes/ice_cubed": true
-              }
-            }
-          }
-        }
-      }
-    },
-    "ice_sculptor": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "player": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:type_specific/player": {
-              "advancements": {
-                "bacaped:biomes/ice_sculptor": true
               }
             }
           }

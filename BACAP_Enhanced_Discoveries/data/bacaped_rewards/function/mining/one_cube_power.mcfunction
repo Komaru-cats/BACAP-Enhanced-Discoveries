@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:mining/one_cube_power",reward_id:"mining/one_cube_power",tier:"challenge"}

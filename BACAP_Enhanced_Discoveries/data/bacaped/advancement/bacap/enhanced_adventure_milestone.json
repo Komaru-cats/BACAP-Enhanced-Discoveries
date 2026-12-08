@@ -623,6 +623,22 @@
         }
       }
     },
+    "the_great_outdoors": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:adventure/the_great_outdoors": true
+              }
+            }
+          }
+        }
+      }
+    },
     "thorny_prices": {
       "trigger": "minecraft:location",
       "conditions": {

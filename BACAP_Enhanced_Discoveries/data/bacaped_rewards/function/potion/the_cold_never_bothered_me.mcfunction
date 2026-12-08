@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:potion/the_cold_never_bothered_me",reward_id:"potion/the_cold_never_bothered_me",tier:"task"}

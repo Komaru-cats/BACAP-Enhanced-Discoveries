@@ -114,7 +114,8 @@
             }
           },
           "minecraft:trial_omen": {},
-          "minecraft:saturation": {}
+          "minecraft:saturation": {},
+          "minecraft:freezing": {}
         }
       }
     }

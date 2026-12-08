@@ -304,6 +304,23 @@
         }
       }
     },
+    "frostbite": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:frostbite"
+          }
+        },
+        "killing_blow": {
+          "direct_entity": {
+            "entity_type": "minecraft:firework_rocket"
+          }
+        }
+      }
+    },
     "parched": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
@@ -367,6 +384,9 @@
     ],
     [
       "camel_husk"
+    ],
+    [
+      "frostbite"
     ],
     [
       "parched"

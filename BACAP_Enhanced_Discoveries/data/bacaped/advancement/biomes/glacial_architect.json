@@ -7,7 +7,7 @@
       }
     },
     "title": {
-      "translate": "Ice Sculptor"
+      "translate": "Glacial Architect"
     },
     "description": {
       "translate": "Place 200 blocks of Blue Ice",
@@ -42,6 +42,6 @@
     }
   },
   "rewards": {
-    "function": "bacaped_rewards:biomes/ice_sculptor"
+    "function": "bacaped_rewards:biomes/glacial_architect"
   }
 }

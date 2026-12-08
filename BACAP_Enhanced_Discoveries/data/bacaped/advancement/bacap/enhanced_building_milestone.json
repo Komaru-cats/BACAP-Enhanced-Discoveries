@@ -95,6 +95,22 @@
         }
       }
     },
+    "home_away_from_home": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:building/home_away_from_home": true
+              }
+            }
+          }
+        }
+      }
+    },
     "pot_on_a_pot": {
       "trigger": "minecraft:location",
       "conditions": {

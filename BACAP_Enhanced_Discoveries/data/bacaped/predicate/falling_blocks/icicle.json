@@ -1,0 +1,19 @@
+{
+  "terms": [
+    {
+      "entity": "this",
+      "predicate": {
+        "minecraft:nbt": "{BlockState:\"minecraft:icicle\"}"
+      },
+      "type": "minecraft:entity_properties"
+    },
+    {
+      "entity": "this",
+      "predicate": {
+        "minecraft:nbt": "{BlockState:{id:\"minecraft:icicle\"}}"
+      },
+      "type": "minecraft:entity_properties"
+    }
+  ],
+  "type": "minecraft:any_of"
+}

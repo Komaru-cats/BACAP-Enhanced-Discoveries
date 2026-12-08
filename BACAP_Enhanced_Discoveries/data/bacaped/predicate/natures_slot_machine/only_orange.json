@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    "bacaped:natures_slot_machine/has_orange_leaves",
+    {
+      "type": "minecraft:inverted",
+      "term": "bacaped:natures_slot_machine/has_red_leaves"
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": "bacaped:natures_slot_machine/has_yellow_leaves"
+    }
+  ]
+}

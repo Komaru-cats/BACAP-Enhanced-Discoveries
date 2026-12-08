@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:chiseled_soulshale"
+    },
+    "title": {
+      "translate": "Something Beneath Us"
+    },
+    "description": {
+      "translate": "Obtain Chiseled Soulshale in an Ancient City",
+      "color": "green"
+    },
+    "frame": "task",
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/fallen_kingdom",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:chiseled_soulshale"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "bacaped_rewards:mining/something_beneath_us"
+  }
+}

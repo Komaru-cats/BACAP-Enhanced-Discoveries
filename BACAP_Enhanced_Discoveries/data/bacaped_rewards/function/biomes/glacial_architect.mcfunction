@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:biomes/glacial_architect",reward_id:"biomes/glacial_architect",tier:"goal"}

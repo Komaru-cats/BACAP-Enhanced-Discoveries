@@ -1,7 +1,7 @@
 {
   "pack": {
-        "min_format": [121.0],
-        "max_format": [121.0],
+        "min_format": [129.0],
+        "max_format": [129.0],
         "description": [{"text":"ED ","color":"#74B021", "bold":true},{"text":"HC ","color":"dark_red", "bold":true},{"text":"– Hardcore-Friendly Edition","color":"gray", "bold":false}]
   }
 }

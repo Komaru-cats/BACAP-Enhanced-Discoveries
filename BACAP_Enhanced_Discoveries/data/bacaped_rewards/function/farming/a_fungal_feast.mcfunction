@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:farming/a_fungal_feast",reward_id:"farming/a_fungal_feast",tier:"task"}

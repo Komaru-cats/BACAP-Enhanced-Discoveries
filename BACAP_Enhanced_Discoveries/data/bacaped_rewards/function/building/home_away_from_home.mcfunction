@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:building/home_away_from_home",reward_id:"building/home_away_from_home",tier:"goal"}

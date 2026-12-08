@@ -15,6 +15,22 @@
   },
   "parent": "bacaped:bacap/enhanced_building_milestone",
   "criteria": {
+    "a_fungal_feast": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:farming/a_fungal_feast": true
+              }
+            }
+          }
+        }
+      }
+    },
     "apple_addiction": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -41,6 +57,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:farming/auto_cactus": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "bouncy_biology": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:farming/bouncy_biology": true
               }
             }
           }
@@ -233,6 +265,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:farming/more_more_cookies": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "natures_slot_machine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:farming/natures_slot_machine": true
               }
             }
           }

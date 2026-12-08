@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:adventure/the_great_outdoors",reward_id:"adventure/the_great_outdoors",tier:"challenge"}

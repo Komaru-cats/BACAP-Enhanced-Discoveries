@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:potion/cold_blooded_killer",reward_id:"potion/cold_blooded_killer",tier:"goal"}

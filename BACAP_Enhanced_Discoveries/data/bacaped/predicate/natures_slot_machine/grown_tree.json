@@ -1,0 +1,169 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:match_tool",
+      "predicate": {
+        "items": "minecraft:bone_meal"
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:poplar_log",
+          "state": {
+            "axis": "y"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:any_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "offsetY": -1,
+          "predicate": {
+            "block": {
+              "blocks": "#minecraft:dirt"
+            }
+          }
+        },
+        {
+          "type": "minecraft:location_check",
+          "offsetY": -1,
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:farmland",
+                "minecraft:moss_block",
+                "minecraft:pale_moss_block"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetX": 1,
+        "predicate": {
+          "fluid": {
+            "fluids": "#minecraft:water"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetX": -1,
+        "predicate": {
+          "fluid": {
+            "fluids": "#minecraft:water"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetY": 1,
+        "predicate": {
+          "fluid": {
+            "fluids": "#minecraft:water"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetY": -1,
+        "predicate": {
+          "fluid": {
+            "fluids": "#minecraft:water"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetZ": 1,
+        "predicate": {
+          "fluid": {
+            "fluids": "#minecraft:water"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetZ": -1,
+        "predicate": {
+          "fluid": {
+            "fluids": "#minecraft:water"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:poplar_log",
+          "state": {
+            "axis": "y"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 2,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:poplar_log",
+          "state": {
+            "axis": "y"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 3,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:poplar_log",
+          "state": {
+            "axis": "y"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 4,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:poplar_log",
+          "state": {
+            "axis": "y"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -47,6 +47,22 @@
         }
       }
     },
+    "cryo_artillery": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:weaponry/cryo_artillery": true
+              }
+            }
+          }
+        }
+      }
+    },
     "dead-eye": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -169,6 +185,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:weaponry/snow_fights": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "snowballs_big_brother": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:weaponry/snowballs_big_brother": true
               }
             }
           }

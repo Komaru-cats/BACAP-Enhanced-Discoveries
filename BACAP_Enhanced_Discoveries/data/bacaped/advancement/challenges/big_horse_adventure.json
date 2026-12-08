@@ -32,6 +32,23 @@
         }
       }
     },
+    "ice_caves": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "minecraft:ice_caves"
+            },
+            "minecraft:vehicle": {
+              "entity_type": "minecraft:horse"
+            }
+          }
+        }
+      }
+    },
     "dappled_forest": {
       "trigger": "minecraft:location",
       "conditions": {

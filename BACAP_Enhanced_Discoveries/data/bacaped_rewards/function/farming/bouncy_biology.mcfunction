@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:farming/bouncy_biology",reward_id:"farming/bouncy_biology",tier:"task"}

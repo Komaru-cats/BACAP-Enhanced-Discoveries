@@ -41,7 +41,7 @@
           "type": {
             "tags": [
               {
-                "id": "#bacaped:is_fireworks",
+                "id": "minecraft:fireworks",
                 "expected": false
               }
             ]
@@ -69,8 +69,6 @@
             "location": {
               "fluid": {
                 "fluids": [
-                  "minecraft:flowing_lava",
-                  "minecraft:flowing_water",
                   "minecraft:lava",
                   "minecraft:water"
                 ]

@@ -34,6 +34,22 @@
         }
       }
     },
+    "cold_blooded_killer": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:potion/cold_blooded_killer": true
+              }
+            }
+          }
+        }
+      }
+    },
     "cowabunga_it_is": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -140,6 +156,38 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:potion/seasick": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "the_cold_never_bothered_me": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:potion/the_cold_never_bothered_me": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "thermal_shock": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:potion/thermal_shock": true
               }
             }
           }

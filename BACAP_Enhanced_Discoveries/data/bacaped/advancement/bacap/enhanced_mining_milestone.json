@@ -143,6 +143,22 @@
         }
       }
     },
+    "industrial_refrigeration": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:mining/industrial_refrigeration": true
+              }
+            }
+          }
+        }
+      }
+    },
     "light_at_the_end_of_the_tunnel": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -223,6 +239,22 @@
         }
       }
     },
+    "one_cube_power": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:mining/one_cube_power": true
+              }
+            }
+          }
+        }
+      }
+    },
     "pitmaster": {
       "trigger": "minecraft:location",
       "conditions": {
@@ -281,6 +313,22 @@
             "minecraft:type_specific/player": {
               "advancements": {
                 "bacaped:mining/reinforced_miner": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "something_beneath_us": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:mining/something_beneath_us": true
               }
             }
           }

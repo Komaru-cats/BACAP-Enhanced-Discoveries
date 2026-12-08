@@ -1,1 +1,0 @@
-function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:biomes/ice_sculptor",reward_id:"biomes/ice_sculptor",tier:"goal"}

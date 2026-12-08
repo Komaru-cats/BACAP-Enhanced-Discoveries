@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:compass"
+    },
+    "title": {
+      "translate": "Home Away from Home"
+    },
+    "description": {
+      "translate": "Preserve your respawn point by sleeping in a Straw Bed at least 10,000 blocks away from it",
+      "color": "#75E1FF"
+    },
+    "frame": "goal",
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/strawman_fallacy",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "bacaped_rewards:building/home_away_from_home"
+  }
+}

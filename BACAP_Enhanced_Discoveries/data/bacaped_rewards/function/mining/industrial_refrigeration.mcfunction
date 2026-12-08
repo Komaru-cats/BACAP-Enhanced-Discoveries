@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:mining/industrial_refrigeration",reward_id:"mining/industrial_refrigeration",tier:"task"}

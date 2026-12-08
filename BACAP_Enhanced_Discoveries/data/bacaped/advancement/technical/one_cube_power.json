@@ -1,0 +1,42 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "bacaped:mining/one_cube_power": false
+              }
+            },
+            "minecraft:equipment": {
+              "mainhand": {
+                "items": "#minecraft:spears"
+              }
+            },
+            "minecraft:vehicle": {
+              "entity_type": "minecraft:pig",
+              "minecraft:vehicle": {
+                "entity_type": "#minecraft:boat",
+                "minecraft:movement": {
+                  "horizontal_speed": {
+                    "min": 30
+                  }
+                },
+                "minecraft:location": {
+                  "biomes": "#minecraft:is_ocean"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "bacaped:one_cube_power/trigger"
+  }
+}

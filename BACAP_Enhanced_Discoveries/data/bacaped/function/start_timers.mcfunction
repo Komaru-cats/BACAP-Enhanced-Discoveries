@@ -62,6 +62,10 @@ scoreboard objectives add bacaped_villager_profession_blocks_mined dummy
 scoreboard objectives add bacaped_chunk dummy
 scoreboard players set #bacaped_16 bacaped_chunk 16
 
+# Nature's Slop (actually slot but slop is funnier) Machine
+scoreboard objectives add bacaped_natures_slot_machine_prev dummy
+scoreboard objectives add bacaped_natures_slot_machine_prev2 dummy
+
 # Display Scoreboards
 scoreboard objectives add bacaped_advancements dummy {"translate":"ED Advancements","color":"white"}
 scoreboard objectives add bacaped_all_advancements dummy {"translate":"All ED Advancements","color":"white"}

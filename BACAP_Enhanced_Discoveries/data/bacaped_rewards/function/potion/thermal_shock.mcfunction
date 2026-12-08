@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:potion/thermal_shock",reward_id:"potion/thermal_shock",tier:"task"}

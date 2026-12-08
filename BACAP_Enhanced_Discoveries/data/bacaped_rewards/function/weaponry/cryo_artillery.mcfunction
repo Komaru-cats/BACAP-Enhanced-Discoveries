@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:weaponry/cryo_artillery",reward_id:"weaponry/cryo_artillery",tier:"challenge"}

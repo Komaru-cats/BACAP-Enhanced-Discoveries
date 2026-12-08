@@ -57,6 +57,26 @@
           }
         }
       }
+    },
+    "icicle": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "minecraft:nbt": "{BlockState:{id:\"minecraft:icicle\"}}"
+          }
+        }
+      }
+    },
+    "icicle_plain": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "minecraft:nbt": "{BlockState:\"minecraft:icicle\"}"
+          }
+        }
+      }
     }
   },
   "requirements": [
@@ -64,7 +84,9 @@
       "pointed_dripstone",
       "pointed_dripstone_plain",
       "sulfur_spike_trigger",
-      "sulfur_spike_plain"
+      "sulfur_spike_plain",
+      "icicle",
+      "icicle_plain"
     ]
   ],
   "rewards": {

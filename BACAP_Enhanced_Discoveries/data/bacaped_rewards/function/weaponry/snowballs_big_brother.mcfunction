@@ -1,0 +1,1 @@
+function bacaped_rewards:advancement_made_macro {adv_id:"bacaped:weaponry/snowballs_big_brother",reward_id:"weaponry/snowballs_big_brother",tier:"goal"}

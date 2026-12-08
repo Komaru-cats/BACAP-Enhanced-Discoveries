@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_spear"
+    },
+    "title": {
+      "translate": "One Cube Power"
+    },
+    "description": {
+      "translate": "Reach a speed of at least 30 blocks per second while riding a Pig in a Boat pulled by a Cold Sulfur Cube, while holding a Spear in the Ocean",
+      "color": "dark_purple"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/slide_on_by",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "bacaped_rewards:mining/one_cube_power"
+  }
+}

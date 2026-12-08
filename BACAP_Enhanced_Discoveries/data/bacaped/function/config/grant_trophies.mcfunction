@@ -116,6 +116,7 @@ execute as @s[advancements={bacaped:farming/apple_addiction=true}] run function 
 execute as @s[advancements={bacaped:farming/eco_warrior=true}] run function bacaped_rewards:trophy/farming/eco_warrior
 execute as @s[advancements={bacaped:farming/its_midnight_already=true}] run function bacaped_rewards:trophy/farming/its_midnight_already
 execute as @s[advancements={bacaped:farming/more_more_cookies=true}] run function bacaped_rewards:trophy/farming/more_more_cookies
+execute as @s[advancements={bacaped:farming/natures_slot_machine=true}] run function bacaped_rewards:trophy/farming/natures_slot_machine
 execute as @s[advancements={bacaped:farming/plant_enthusiast=true}] run function bacaped_rewards:trophy/farming/plant_enthusiast
 execute as @s[advancements={bacaped:mining/complete_orellection=true}] run function bacaped_rewards:trophy/mining/complete_orellection
 execute as @s[advancements={bacaped:mining/copper_king=true}] run function bacaped_rewards:trophy/mining/copper_king

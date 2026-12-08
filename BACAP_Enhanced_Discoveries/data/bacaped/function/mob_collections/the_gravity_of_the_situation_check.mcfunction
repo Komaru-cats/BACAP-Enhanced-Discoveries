@@ -5,6 +5,7 @@ execute if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft
         if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/scaffolding] \
         if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/suspicious_gravel] \
         if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/suspicious_sand] \
+        if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/icicle] \
         if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/pointed_dripstone] \
         if entity @e[type=falling_block,distance=..16,predicate=bacaped:falling_blocks/sulfur_spike] \
         if entity @e[type=falling_block,distance=..16,nbt={BlockState:"minecraft:magenta_concrete_powder"}] \

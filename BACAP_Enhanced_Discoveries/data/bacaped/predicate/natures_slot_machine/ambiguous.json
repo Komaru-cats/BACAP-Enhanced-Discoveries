@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:inverted",
+  "term": {
+    "type": "minecraft:any_of",
+    "terms": [
+      "bacaped:natures_slot_machine/only_red",
+      "bacaped:natures_slot_machine/only_orange",
+      "bacaped:natures_slot_machine/only_yellow"
+    ]
+  }
+}

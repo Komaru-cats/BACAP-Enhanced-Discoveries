@@ -1,0 +1,220 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:brown_cushion"
+    },
+    "title": {
+      "translate": "The Great Outdoors"
+    },
+    "description": {
+      "translate": "Visit all types of Abandoned Camps",
+      "color": "dark_purple"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/the_wolves_got_em",
+  "criteria": {
+    "bamboo_jungle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_bamboo_jungle"
+          }
+        }
+      }
+    },
+    "birch_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_birch_forest"
+          }
+        }
+      }
+    },
+    "cherry_grove": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_cherry_grove"
+          }
+        }
+      }
+    },
+    "dappled_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_dappled_forest"
+          }
+        }
+      }
+    },
+    "flower_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_flower_forest"
+          }
+        }
+      }
+    },
+    "forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_forest"
+          }
+        }
+      }
+    },
+    "meadow": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_meadow"
+          }
+        }
+      }
+    },
+    "old_growth_birch_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_old_growth_birch_forest"
+          }
+        }
+      }
+    },
+    "old_growth_pine_taiga": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_old_growth_pine_taiga"
+          }
+        }
+      }
+    },
+    "old_growth_spruce_taiga": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_old_growth_spruce_taiga"
+          }
+        }
+      }
+    },
+    "pale_garden": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_pale_garden"
+          }
+        }
+      }
+    },
+    "savanna": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_savanna"
+          }
+        }
+      }
+    },
+    "snowy_taiga": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_snowy_taiga"
+          }
+        }
+      }
+    },
+    "sparse_jungle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_sparse_jungle"
+          }
+        }
+      }
+    },
+    "swamp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_swamp"
+          }
+        }
+      }
+    },
+    "taiga": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_taiga"
+          }
+        }
+      }
+    },
+    "windswept_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_windswept_forest"
+          }
+        }
+      }
+    },
+    "wooded_badlands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "structures": "minecraft:abandoned_camp_wooded_badlands"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "bacaped_rewards:adventure/the_great_outdoors"
+  }
+}
