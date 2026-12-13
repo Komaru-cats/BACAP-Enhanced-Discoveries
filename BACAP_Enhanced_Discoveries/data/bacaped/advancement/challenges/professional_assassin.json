@@ -421,11 +421,21 @@
     "wandering_trader": {
       "trigger": "minecraft:location",
       "conditions": {
-        "entity": {
+        "player": {
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "entity_type": "minecraft:wandering_trader"
+            "minecraft:type_specific/player": {
+              "stats": [
+                {
+                  "type": "minecraft:killed",
+                  "stat": "minecraft:wandering_trader",
+                  "value": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
           }
         }
       }
@@ -1291,11 +1301,21 @@
     "skeleton_horse": {
       "trigger": "minecraft:location",
       "conditions": {
-        "entity": {
+        "player": {
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "entity_type": "minecraft:skeleton_horse"
+            "minecraft:type_specific/player": {
+              "stats": [
+                {
+                  "type": "minecraft:killed",
+                  "stat": "minecraft:skeleton_horse",
+                  "value": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
           }
         }
       }
